@@ -1,6 +1,6 @@
 {
   "$schema": "./node_modules/wrangler/config-schema.json",
-  "name": "kaveri-admin",
+  "name": "kaveri-womens-fashion-admin",
   "main": ".open-next/worker.js",
   "upload_source_maps": true,
   "compatibility_date": "2026-11-28",
@@ -15,7 +15,7 @@
   "services": [
     {
       "binding": "WORKER_SELF_REFERENCE",
-      "service": "kaveri-admin",
+      "service": "kaveri-womens-fashion-admin",
     },
   ],
 }
