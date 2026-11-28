@@ -1,7 +1,7 @@
 import type { NextConfig } from "next";
+import { initOpenNextCloudflareForDev } from "@opennextjs/cloudflare";
 
 const nextConfig: NextConfig = {
-  /* config options here */
   turbopack: {
     rules: {
       "*.css": {
@@ -11,5 +11,7 @@ const nextConfig: NextConfig = {
     },
   },
 };
+
+initOpenNextCloudflareForDev();
 
 export default nextConfig;
